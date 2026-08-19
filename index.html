@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HinCart — Modern Online Store</title>
+<meta name="description" content="HinCart is a modern online store for electronics, fashion, accessories, home and beauty products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ========== HEADER / NAVBAR ========== -->
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Hin<span>Cart</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link" aria-label="View cart">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-copy">
+            <span class="eyebrow">Start season, New picks</span>
+            <h1>Everything You Need. <em>Modern Smart Store.</em></h1>
+            <p> Discover great products at prices you'll love — from electronics and fashion to
+                 accessories, home essentials, and beauty products, all 
+                 in one convenient place.</p>
+            <div class="hero-actions">
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+                <a href="#categories" class="btn btn-outline">Explore Products</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+           <img src="assets\IMG2.png">
+            
+            <div class="tag-float tag-1">✓ Free shipping over ₹1500</div>
+            <div class="tag-float tag-2">★ 4.5 average rating</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CATEGORY SECTION ========== -->
+<section id="categories">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">Browse</span>
+                <h2>Shop by Category</h2>
+            </div>
+            <p>Jump straight to what you're looking for.</p>
+        </div>
+        <div class="categories-grid">
+            <a class="category-card" href="products.html?category=Electronics">
+                <div class="cat-icon">🎧<img src=" https://shorturl.at/eg4uG"></div>
+                <span>Electronics</span>
+            </a>
+            <a class="category-card" href="products.html?category=Fashion">
+                <div class="cat-icon">👕 <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmaW50DSHaBOU5LDMZBoDeH5Vss_Yf3BZWWUiBYb9dabAXJICVV3EQyl4&s=10"></div>
+                <span>Fashion</span>
+            </a>
+            <a class="category-card" href="products.html?category=Accessories">
+                <div class="cat-icon">🎒</div>
+                <span>Accessories</span>
+            </a>
+            <a class="category-card" href="products.html?category=Home">
+                <div class="cat-icon">💡</div>
+                <span>Home</span>
+            </a>
+            <a class="category-card" href="products.html?category=Beauty">
+                <div class="cat-icon">💄<img src=" data:image/jpeg;base64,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"></div>
+                <span>Beauty</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FEATURED PRODUCTS (rendered by JavaScript) ========== -->
+<section>
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">Handpicked</span>
+                <h2>Featured Products</h2>
+            </div>
+            <a href="products.html" class="btn btn-outline">View All Products</a>
+        </div>
+        <div class="product-grid" id="featuredGrid">
+            <!-- Product cards are generated dynamically by main.js -->
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+
+
+    
+
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Hin<span>Cart</span></a>
+                <p>Ek modern online clothing store, jahan aapko stylish aur trendy kapdon
+                     ki shopping ka simple 
+                    aur smooth experience milega — product dekhne se lekar checkout tak.”</p>
+                <div class="social-row">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="Twitter">tw</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="contact.html">Shipping Info</a></li>
+                    <li><a href="contact.html">Returns</a></li>
+                    <li><a href="cart.html">Track Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="products.html?category=Electronics">Electronics</a></li>
+                    <li><a href="products.html?category=Fashion">Fashion</a></li>
+                    <li><a href="products.html?category=Home">Home</a></li>
+                    <li><a href="products.html?category=Beauty">Beauty</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 HinCart. All rights reserved.</div>
+    </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
